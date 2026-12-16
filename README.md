@@ -1,4 +1,4 @@
-# Playwright RAG Testing Framework
+# Playwright Self-Healing Testing Framework
 
 A **Playwright + TypeScript** test automation framework built using AI-assisted / RAG-guided generation ([`playwright-mcp-context.md`](playwright-mcp-context.md) + structured prompt files in [`prompts/`](prompts/)), following the Page Object Model (POM), fixture-based dependency injection, data-driven testing, Dockerized execution, and multi-format reporting.
 
@@ -19,7 +19,7 @@ The framework separates **how** code is structured from **what** is tested:
 ## Project Structure & Modules
 
 ```text
-Playwright_RAG_Testing/
+Playwright_Self_Healing/
 ├── api/
 │   ├── endpoints/
 │   │   └── routes.ts                        # Centralized API route definitions

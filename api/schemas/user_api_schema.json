@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "email", "username", "password", "name", "address", "phone"],
+  "properties": {
+    "id": { "type": "number" },
+    "email": { "type": "string" },
+    "username": { "type": "string" },
+    "password": { "type": "string" },
+    "name": {
+      "type": "object",
+      "required": ["firstname", "lastname"],
+      "properties": {
+        "firstname": { "type": "string" },
+        "lastname": { "type": "string" }
+      }
+    },
+    "address": {
+      "type": "object",
+      "required": ["city", "street", "number", "zipcode", "geolocation"],
+      "properties": {
+        "city": { "type": "string" },
+        "street": { "type": "string" },
+        "number": { "type": "number" },
+        "zipcode": { "type": "string" },
+        "geolocation": {
+          "type": "object",
+          "required": ["lat", "long"],
+          "properties": {
+            "lat": { "type": "string" },
+            "long": { "type": "string" }
+          }
+        }
+      }
+    },
+    "phone": { "type": "string" }
+  }
+}

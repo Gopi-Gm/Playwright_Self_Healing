@@ -1,0 +1,47 @@
+[
+  {
+    "testName": "Valid login - Alex Tester",
+    "email": "alex@stackshop.test",
+    "password": "Password123!",
+    "expected": "success",
+    "expectedUser": "Alex Tester"
+  },
+  {
+    "testName": "Valid login - Sam Reviewer",
+    "email": "sam@stackshop.test",
+    "password": "Password123!",
+    "expected": "success",
+    "expectedUser": "Sam Reviewer"
+  },
+  {
+    "testName": "Valid login - uppercase and whitespace email",
+    "email": "  ALEX@stackshop.test  ",
+    "password": "Password123!",
+    "expected": "success",
+    "expectedUser": "Alex Tester"
+  },
+  {
+    "testName": "Invalid login - locked account",
+    "email": "locked@stackshop.test",
+    "password": "Password123!",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - wrong password",
+    "email": "alex@stackshop.test",
+    "password": "WrongPassword!",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - invalid email format",
+    "email": "not-an-email",
+    "password": "Password123!",
+    "expected": "failure"
+  },
+  {
+    "testName": "Invalid login - blank email and password",
+    "email": "",
+    "password": "",
+    "expected": "failure"
+  }
+]

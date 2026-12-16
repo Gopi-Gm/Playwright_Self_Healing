@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Test outputs & reports
+reports/
+custom-report/
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+dist/
+
+# Playwright & IDE caches
+.playwright/
+playwright/.auth/
+.playwright-cli/
+.playwright-mcp/
+.vscode/
+*.log

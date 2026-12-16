@@ -1,0 +1,31 @@
+{
+  "name": "opencart_playwright",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript Automation Framework for Web, API, and DB testing",
+  "scripts": {
+    "test:api": "playwright test --grep @api",
+    "test:web": "playwright test --grep @web",
+    "test:master": "playwright test --grep @master",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:e2e": "playwright test --grep @e2e",
+    "test:datadriven": "playwright test --grep @datadriven",
+    "test:master:headed": "playwright test --grep @master --headed",
+    "test:sanity:debug": "playwright test --grep @sanity --debug"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@faker-js/faker": "^9.6.0",
+    "ajv": "^8.17.1",
+    "allure-playwright": "^3.2.1",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "luxon": "^3.5.0",
+    "mysql2": "^3.14.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.10"
+  }
+}
